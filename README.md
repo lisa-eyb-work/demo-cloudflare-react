@@ -1,2 +1,5 @@
 # demo-cloudflare-react
-Demo React + Vite app for a Cloudflare Pages tutorial
+
+مشروع تجريبي بسيط بـ React + Vite لشرح النشر على Cloudflare Pages.
+
+الموقع بيتنشر أوتوماتيك مع كل push على main.
